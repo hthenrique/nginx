@@ -1,7 +1,10 @@
 controller:
+  hostNetwork: true
   service:
     type: NodePort
   ingressClassResource:
     name: nginx
     enabled: true
     default: true
+  extraArgs:
+    enable-ssl-passthrough: true
